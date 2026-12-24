@@ -1,0 +1,9 @@
+{
+  "name": "neofex-frontend",
+  "version": "1.0.0",
+  "description": "",
+  "workspaces": [
+    "packages/*",
+    "services/*"
+  ]
+}
